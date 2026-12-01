@@ -4289,3 +4289,51 @@ h3 {
         font-size: 2.25rem;
     }
 }
+
+
+/* =========================================================
+   DOSSIER — CONTINGUT AVIAT DISPONIBLE
+========================================================= */
+
+.dossier-coming-soon {
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+}
+
+/* CAPA GRANAT AMB EL MISSATGE */
+
+.dossier-coming-soon::after {
+    content: "AVIAT DISPONIBLE";
+
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--granat);
+    color: white;
+
+    font-family:
+        'Inter',
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+
+    opacity: 0;
+    transition: opacity .25s ease;
+}
+
+/* APARICIÓ EN PASSAR EL CURSOR */
+
+.dossier-coming-soon:hover::after,
+.dossier-coming-soon:focus-visible::after {
+    opacity: 1;
+}
+
