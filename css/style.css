@@ -878,12 +878,13 @@ h3 {
 
 }
 
+
 /* =========================================================
    INSTAGRAM
 ========================================================= */
 
 .instagram-section {
-    padding: 42px 0 46px;
+    padding: 38px 0 42px;
     background: var(--granat);
     color: var(--crema);
 }
@@ -894,17 +895,8 @@ h3 {
 }
 
 .instagram-header {
-    margin-bottom: 24px;
+    margin-bottom: 22px;
     text-align: center;
-}
-
-.instagram-kicker {
-    margin: 0 0 3px;
-    color: rgba(255,255,255,.72);
-    font-family: 'Inter', Helvetica, Arial, sans-serif;
-    font-size: .68rem;
-    font-weight: 700;
-    letter-spacing: .12em;
 }
 
 .instagram-header h2 {
@@ -920,7 +912,7 @@ h3 {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    margin-top: 12px;
+    margin-top: 10px;
     color: var(--crema);
     font-family: 'Inter', Helvetica, Arial, sans-serif;
     font-size: .82rem;
@@ -936,35 +928,62 @@ h3 {
     font-size: 1rem;
 }
 
-.instagram-feed {
-    width: 100%;
-    min-height: 120px;
+
+/* GRAELLA DE PUBLICACIONS */
+
+.instagram-grid {
+    width: min(920px, 100%);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
 }
 
-.instagram-feed behold-widget {
+.instagram-grid a {
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    background: rgba(255,255,255,.08);
+}
+
+.instagram-grid img {
     display: block;
     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s ease, opacity .35s ease;
 }
+
+.instagram-grid a:hover img {
+    transform: scale(1.045);
+    opacity: .88;
+}
+
 
 /* MÒBIL */
 
 @media (max-width: 700px) {
+
     .instagram-section {
-        padding: 34px 0 38px;
+        padding: 32px 0 34px;
     }
 
     .instagram-header {
-        margin-bottom: 18px;
+        margin-bottom: 17px;
     }
 
     .instagram-header h2 {
         font-size: 2.25rem;
     }
 
-    .instagram-feed {
-        min-height: 100px;
+    .instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
     }
+
 }
+
 
 
 /* =========================================================
